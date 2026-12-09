@@ -1,0 +1,13 @@
+Programa rejeitado.
+Erros lexicos: 6 | Erros sintaticos: 4
+Analise semantica nao executada.
+Linha 2: Identificador ou palavra reservada invalida: Variavel
+Linha 2: erro sintatico: syntax error, unexpected TK_VIRGULA, expecting TK_ID
+Linha 2: Identificador ou palavra reservada invalida: abcdefgh
+Linha 3: Simbolo invalido: :
+Linha 3: erro sintatico: syntax error, unexpected TK_NUMINT, expecting TK_ATRIB or TK_ABRECOL
+Linha 4: Simbolo invalido: @
+Linha 4: erro sintatico: syntax error, unexpected TK_NUMINT
+Linha 5: Mensagem nao fechada: "mensagem sem fechamento
+Linha 6: erro sintatico: syntax error, unexpected TK_FIMPROG, expecting TK_ID or TK_MSG
+Linha 7: Comentario nao fechado: {

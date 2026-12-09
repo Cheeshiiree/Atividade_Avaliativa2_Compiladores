@@ -1,0 +1,6 @@
+PROGRAMA {teste}
+INTEIRO a.
+a := 2 + .
+LEIA .
+ESCREVA a.
+FIMPROG

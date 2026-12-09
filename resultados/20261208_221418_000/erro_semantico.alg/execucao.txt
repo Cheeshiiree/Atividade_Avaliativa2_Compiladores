@@ -1,0 +1,10 @@
+Programa rejeitado por erros semanticos. AST apenas sintatica.
+Erros lexicos: 0 | Erros sintaticos: 0
+Erros semanticos: 7
+Linha 2: erro semantico: declaracao duplicada de 'a'
+Linha 4: erro semantico: dimensao invalida de 'vazio'
+Linha 5: erro semantico: variavel 'x' nao declarada
+Linha 6: erro semantico: atribuicao incompativel: INTEIRO recebe REAL
+Linha 7: erro semantico: indice de 'vetor' deve ser inteiro
+Linha 8: erro semantico: escalar 'a' nao pode ser indexado
+Linha 9: erro semantico: vetor 'vetor' exige indice

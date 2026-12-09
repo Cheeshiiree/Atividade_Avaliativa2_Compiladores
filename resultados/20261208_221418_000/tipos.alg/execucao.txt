@@ -1,0 +1,3 @@
+Programa reconhecido. AST validada.
+Erros lexicos: 0 | Erros sintaticos: 0
+Erros semanticos: 0

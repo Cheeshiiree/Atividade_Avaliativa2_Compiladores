@@ -1,0 +1,8 @@
+ALG26 - CTCO06 Compiladores
+Anna Beatryz Costa - 2025007883
+Emilly Vitória Pereira da Silva - 2023008676
+
+Extraia todos os arquivos do ZIP em uma mesma pasta.
+Abra Alg26_Menu.exe para usar o menu.
+Mantenha alg26.exe, parser.output e os arquivos .alg na mesma pasta.
+Os resultados sao gravados em resultados/.

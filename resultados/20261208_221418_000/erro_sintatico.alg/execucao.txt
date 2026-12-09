@@ -1,0 +1,5 @@
+Programa rejeitado.
+Erros lexicos: 0 | Erros sintaticos: 2
+Analise semantica nao executada.
+Linha 3: erro sintatico: syntax error, unexpected TK_PONTO, expecting TK_ABREPAR or TK_ID or TK_NUMINT or TK_NUMREAL
+Linha 4: erro sintatico: syntax error, unexpected TK_PONTO, expecting TK_ID

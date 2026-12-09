@@ -1,0 +1,9 @@
+ARQUIVO	RETORNO	LEX	SINT	SEM	TESTE
+exemplo.alg	0	0	0	0	OK
+controle.alg	0	0	0	0	OK
+tipos.alg	0	0	0	0	OK
+erro_semantico.alg	1	0	0	7	OK
+erro_sintatico.alg	1	0	2	N/E	OK
+erros.alg	1	6	4	N/E	OK
+
+6/6 testes aprovados. N/E = nao executada.
